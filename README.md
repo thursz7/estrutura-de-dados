@@ -1,16 +1,26 @@
-# Atividade: Manipulação de Arrays de Objetos em Next.js
+# Desenvolvendo um arquivo README.md rico e bem estruturado para o projeto Next.js do usuário.
+# O arquivo será detalhado, explicando o contexto, a estrutura de dados e as operações solicitadas.
 
-Este projeto demonstra a criação de uma estrutura de dados básica utilizando arrays e objetos em JavaScript/TypeScript, integrada ao ecossistema do **Next.js**.
+readme_content = """# Atividade: Manipulação de Arrays de Objetos em JavaScript
 
-## 📋 Sobre a Atividade
-
-O objetivo é criar um array chamado `alunos` contendo 5 objetos. Cada objeto representa um aluno com as seguintes propriedades:
-* `nome`
-* `idade`
-* `disciplinaPreferida`
-
-Após a criação, o script realiza o acesso dinâmico a posições específicas do array:
-1.  O nome do primeiro aluno (`alunos[0].nome`).
-2.  A disciplina preferida do último aluno (`alunos[alunos.length - 1].disciplinaPreferida`).
+Este repositório contém uma atividade prática de manipulação de estruturas de dados básicas em JavaScript, integrada a um ecossistema **Next.js**. O objetivo principal do exercício é consolidar conceitos fundamentais sobre Arrays e Objetos, simulando uma listagem e acesso a dados de estudantes dentro de uma aplicação web moderna.
 
 ---
+
+## 📋 Descrição do Desafio
+
+A atividade consistia em resolver as seguintes etapas programáticas:
+1. **Criação de um Array:** Definir uma lista estruturada chamada `alunos`.
+2. **Modelagem de Objetos:** Preencher o array com exatamente 5 objetos, onde cada um representa um aluno e possui obrigatoriamente as propriedades:
+   - `nome` (String)
+   - `idade` (Number)
+   - `disciplinaFavorita` ou `disciplinaPreferida` (String)
+3. **Acesso Qualificado aos Dados:**
+   - Acessar e exibir o **nome do primeiro aluno** da lista.
+   - Acessar e exibir a **disciplina favorita do último aluno** da lista.
+
+---
+
+## 💻 Código Implementado
+
+O script abaixo foi desenvolvido utilizando a sintaxe padrão do JavaScript moderno (ES6+). Ele cria a estrutura de dados e utiliza a função nativa `alert()` para exibir os resultados diretamente na interface do navegador:
